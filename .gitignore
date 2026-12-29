@@ -13,9 +13,6 @@ build/
 .env.local
 .env.*.local
 
-# Sensitive data - DO NOT COMMIT
-packages/channels/data/channels.json
-
 # IDE
 .idea/
 .vscode/

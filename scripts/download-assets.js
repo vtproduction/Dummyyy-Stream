@@ -2,7 +2,6 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const http = require('http');
-const { execSync } = require('child_process');
 
 const CHANNELS_PATH = path.join(__dirname, '../packages/channels/data/channels.json');
 const LOGOS_DIR = path.join(__dirname, '../apps/web/public/logos');
@@ -81,13 +80,6 @@ const processChannels = async () => {
     if (updatedCount > 0) {
         console.log(`Updated ${updatedCount} channels. Saving channels.json...`);
         fs.writeFileSync(CHANNELS_PATH, JSON.stringify(channels, null, 2));
-        
-        console.log('Running encode-channels...');
-        try {
-            execSync('node scripts/encode-channels.js', { stdio: 'inherit', cwd: path.join(__dirname, '..') });
-        } catch (e) {
-            console.error('Failed to run encode script', e);
-        }
     } else {
         console.log('No channels updated.');
     }
