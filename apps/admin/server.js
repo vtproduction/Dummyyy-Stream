@@ -3,7 +3,6 @@ const bodyParser = require('body-parser');
 const cors = require('cors');
 const fs = require('fs');
 const path = require('path');
-const { exec } = require('child_process');
 const multer = require('multer');
 
 const app = express();
@@ -11,7 +10,6 @@ const PORT = 3001;
 const PIN = '184216';
 
 const CHANNELS_PATH = path.join(__dirname, '../../packages/channels/data/channels.json');
-const ENCODE_SCRIPT_PATH = path.join(__dirname, '../../scripts/encode-channels.js');
 
 app.use(cors());
 app.use(bodyParser.json({ limit: '50mb' }));
@@ -30,22 +28,6 @@ const authMiddleware = (req, res, next) => {
     next();
 };
 
-// Helper: Run encoding script
-const runEncodingScript = () => {
-    console.log('Running encoding script...');
-    exec(`node ${ENCODE_SCRIPT_PATH}`, (error, stdout, stderr) => {
-        if (error) {
-            console.error(`Encoding error: ${error.message}`);
-            return;
-        }
-        if (stderr) {
-            console.error(`Encoding stderr: ${stderr}`);
-            return;
-        }
-        console.log(`Encoding output: ${stdout}`);
-    });
-};
-
 // Helper: Read Channels
 const readChannels = () => {
     if (!fs.existsSync(CHANNELS_PATH)) {
@@ -58,7 +40,6 @@ const readChannels = () => {
 // Helper: Write Channels
 const writeChannels = (channels) => {
     fs.writeFileSync(CHANNELS_PATH, JSON.stringify(channels, null, 2));
-    runEncodingScript();
 };
 
 // Routes
@@ -91,7 +72,7 @@ app.post('/api/channels', authMiddleware, (req, res) => {
             return res.status(400).json({ error: 'Invalid data format. Expected array.' });
         }
         writeChannels(channels);
-        res.json({ success: true, message: 'Channels saved and encoding started.' });
+        res.json({ success: true, message: 'Channels saved.' });
     } catch (error) {
         res.status(500).json({ error: 'Failed to save channels' });
     }

@@ -66,6 +66,10 @@
 
 .player-screen__controls.visible {
   opacity: 1;
+}
+
+/* Only the top bar takes clicks, so the error overlay's button stays reachable */
+.player-screen__controls.visible .player-screen__top {
   pointer-events: auto;
 }
 

@@ -44,12 +44,12 @@ npm install
 
 ### 2. Configure Channel Data
 
-You can provide your initial channel data by copying your `channels.json` file to:
+Channel data, including plain stream URLs, lives in:
 ```
 packages/channels/data/channels.json
 ```
-> ⚠️ This file is gitignored for security. See `channels.example.json` or the format below.
-> Alternatively, you can use the **Admin Panel** to upload or create channels.
+> This file is committed and bundled into the web app as is. See `channels.example.json` or the format below.
+> You can edit it directly or use the **Admin Panel** to upload or create channels.
 
 ### 3. Build Shared Packages
 

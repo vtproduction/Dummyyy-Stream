@@ -4,1119 +4,979 @@
     "name": "VTV1",
     "description": "VTV1 channel",
     "image_url": "/logos/9dd21aa1-7c1c-47f9-b3cc-587025ff68f7.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImcfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv1-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "b869518a-9948-4d49-8367-6165d5b06e2e",
     "name": "VTV2",
     "description": "VTV2 channel",
     "image_url": "/logos/b869518a-9948-4d49-8367-6165d5b06e2e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImQfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv2-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "ee1b7437-1856-4e7e-9a07-4e7e4ffc0c59",
     "name": "VTV3",
     "description": "VTV3 channel",
     "image_url": "/logos/ee1b7437-1856-4e7e-9a07-4e7e4ffc0c59.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImUfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv3-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "c19424af-7573-4f44-83ef-d213d4865808",
     "name": "VTV4",
     "description": "VTV4 channel",
     "image_url": "/logos/c19424af-7573-4f44-83ef-d213d4865808.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImIfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv4-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "a20a2e91-ffcd-4d06-b0cf-edb6ae8f1f36",
     "name": "VTV5",
     "description": "VTV5 channel",
     "image_url": "/logos/a20a2e91-ffcd-4d06-b0cf-edb6ae8f1f36.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImMfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv5-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "32cc0817-9a0d-4a66-8cb7-62c11c5b9c05",
     "name": "VTV5 Tây Nguyên",
     "description": "VTV5 Tây Nguyên channel",
     "image_url": "/logos/32cc0817-9a0d-4a66-8cb7-62c11c5b9c05.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImMfRFNPdw8XIS9XXh19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv5-tay-nguyen/KenhCoBan.m3u8"
   },
   {
     "item_id": "e05796cc-80a5-44f1-a1fa-fde877581c4f",
     "name": "VTV5 Tây Nam Bộ",
     "description": "VTV5 Tây Nam Bộ channel",
     "image_url": "/logos/e05796cc-80a5-44f1-a1fa-fde877581c4f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImMfRFNPdw8ROXtQXx19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv5-tay-nam-bo/KenhCoBan.m3u8"
   },
   {
     "item_id": "3158c26c-068d-45b1-b2ad-804f0f5c2a6d",
     "name": "VTV Cần Thơ",
     "description": "VTV Cần Thơ channel",
     "image_url": "/logos/3158c26c-068d-45b1-b2ad-804f0f5c2a6d.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIntRUVwbLgkfex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv-can-tho/KenhCoBan.m3u8"
   },
   {
     "item_id": "36aa5995-db10-436b-8cf9-1b16ed85edea",
     "name": "VTV7",
     "description": "VTV7 channel",
     "image_url": "/logos/36aa5995-db10-436b-8cf9-1b16ed85edea.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEImEfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv7-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "fea253dc-d25c-459e-adcb-3bfe66bc77e6",
     "name": "VTV8",
     "description": "VTV8 channel",
     "image_url": "/logos/fea253dc-d25c-459e-adcb-3bfe66bc77e6.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIm4fWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv8-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "da76f54c-e576-4758-816b-033272080c75",
     "name": "VTV9",
     "description": "VTV9 channel",
     "image_url": "/logos/da76f54c-e576-4758-816b-033272080c75.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIm8fWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtv9-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "b4a18eef-fc19-4285-b621-365886465d88",
     "name": "ANTV",
     "description": "ANTV channel",
     "image_url": "/logos/b4a18eef-fc19-4285-b621-365886465d88.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQAeICAde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/antv/KenhCoBan.m3u8"
   },
   {
     "item_id": "b5fb1051-4913-4ad2-b76a-94eb6a1cf166",
     "name": "QPVN",
     "description": "QPVN channel",
     "image_url": "/logos/b5fb1051-4913-4ad2-b76a-94eb6a1cf166.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAAIjgfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/qpvn-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "0e2cfe16-6d56-4dae-a854-4073b0b6a4fc",
     "name": "VTVcab 1 - Vie Giải Trí",
     "description": "VTVcab 1 - Vie Giải Trí channel",
     "image_url": "/logos/0e2cfe16-6d56-4dae-a854-4073b0b6a4fc.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8HdxcZMXtVWVNfdxUCPXtaVB19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-1-vie-giai-tri-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "52d837fd-7b9c-482b-bced-2cd544982c79",
     "name": "VTVcab 2 - Phim Việt",
     "description": "VTVcab 2 - Phim Việt channel",
     "image_url": "/logos/52d837fd-7b9c-482b-bced-2cd544982c79.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8EdxEYPTsfRltTLkwYMHl5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-2-phim-viet-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "b66d5a1c-9f75-4484-a30b-7c5673afb62e",
     "name": "VTVcab10 - On Cine",
     "description": "VTVcab10 - On Cine channel",
     "image_url": "/logos/b66d5a1c-9f75-4484-a30b-7c5673afb62e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUgMGdw4eeTVbXlcbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab10-on-cine-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "7eafb32f-02ba-47f8-99c5-c0eb9c79db18",
     "name": "VTVcab19 - Vie Dramas",
     "description": "VTVcab19 - Vie Dramas channel",
     "image_url": "/logos/7eafb32f-02ba-47f8-99c5-c0eb9c79db18.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUgMPdxcZMXtWQlNbOxJfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab19-vie-dramas/KenhCoBan.m3u8"
   },
   {
     "item_id": "9b2f2a5e-fbfd-4667-864a-7402adaab7be",
     "name": "VTVcab 8 Bibi",
     "description": "VTVcab 8 Bibi channel",
     "image_url": "/logos/9b2f2a5e-fbfd-4667-864a-7402adaab7be.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8OdwMZeTRbHUFSdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-8-bi-bi-sd/KenhCoBan.m3u8"
   },
   {
     "item_id": "9da2544c-ae77-4328-b85c-cc1fdabc69eb",
     "name": "VTVcab 21- Cartoon Kids",
     "description": "VTVcab 21- Cartoon Kids channel",
     "image_url": "/logos/9da2544c-ae77-4328-b85c-cc1fdabc69eb.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8Ea0wTNSRGX11YdwoZMCUfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-21-cartoon-kids-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "cfc07c6a-ba4c-4936-843e-29c2db8a01a5",
     "name": "Vtvcab 4 - On Movies",
     "description": "Vtvcab 4 - On Movies channel",
     "image_url": "/logos/cfc07c6a-ba4c-4936-843e-29c2db8a01a5.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8Cdw4eeTtdRltTKU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-4-on-movies/KenhCoBan.m3u8"
   },
   {
     "item_id": "152ea1ce-f1d9-4290-854a-d28106034276",
     "name": "VTVcab 5 - E Channel",
     "description": "VTVcab 5 - E Channel channel",
     "image_url": "/logos/152ea1ce-f1d9-4290-854a-d28106034276.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8DdwRdNz5TXlxTNkwYMHl5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-5-e-channel-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "3c32da06-7aac-4c64-872b-1a0cf3d5c7ec",
     "name": "VTVcab 12 - StyleTV",
     "description": "VTVcab 12 - StyleTV channel",
     "image_url": "/logos/3c32da06-7aac-4c64-872b-1a0cf3d5c7ec.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8HaEwDIC9eVUZAdwkUex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-12-styletv-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "b3b948f9-d265-4617-9ca1-3691f8c84591",
     "name": "VTVcab15 - On Music",
     "description": "VTVcab15 - On Music channel",
     "image_url": "/logos/b3b948f9-d265-4617-9ca1-3691f8c84591.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUgMDdw4eeTtHQ1tVdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab15-on-music/KenhCoBan.m3u8"
   },
   {
     "item_id": "8369514f-19f2-4213-95db-4472a8fe9fd3",
     "name": "Vtvcab17 - Trending TV",
     "description": "Vtvcab17 - Trending TV channel",
     "image_url": "/logos/8369514f-19f2-4213-95db-4472a8fe9fd3.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUgMBdxUCMThWWVxRdxUGex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab17-trending-tv/KenhCoBan.m3u8"
   },
   {
     "item_id": "c4736675-475b-4adb-b557-3448f6dca290",
     "name": "VTVcab 20 - V Family",
     "description": "VTVcab 20 - V Family channel",
     "image_url": "/logos/c4736675-475b-4adb-b557-3448f6dca290.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8EakwGeTBTXVtaI0wYMHl5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-20-v-family-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "d17fc628-dd9f-4438-83ed-ffe856b2a390",
     "name": "VTVcab 22 - Life TV",
     "description": "VTVcab 22 - Life TV channel",
     "image_url": "/logos/d17fc628-dd9f-4438-83ed-ffe856b2a390.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8EaEwcPTBXHUZAdwkUex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-22-life-tv-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "40cffb46-e92b-4858-a232-e5df24a23895",
     "name": "VTVcab 23 - Golf Channel(Kênh VTV Cab)",
     "description": "VTVcab 23 - Golf Channel(Kênh VTV Cab) channel",
     "image_url": "/logos/40cffb46-e92b-4858-a232-e5df24a23895.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8EaUwXOzpUHVFeOw8eMTode1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-23-golf-channel/KenhCoBan.m3u8"
   },
   {
     "item_id": "ccc0e649-e546-455b-8494-1c1b2385c5d2",
     "name": "VTVcab 9 - InfoTV",
     "description": "VTVcab 9 - InfoTV channel",
     "image_url": "/logos/ccc0e649-e546-455b-8494-1c1b2385c5d2.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUh8PdwgeMjlGRh9ePk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-9-infotv-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "44aa9f94-5a25-43e4-b8e9-658b79aa44f9",
     "name": "VTVcab13-On Homeshopping",
     "description": "VTVcab13-On Homeshopping channel",
     "image_url": "/logos/44aa9f94-5a25-43e4-b8e9-658b79aa44f9.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcEIjVTUgMFdw4eeT5dXVdFMg4AJD9cVx19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab13-on-homeshopping/KenhCoBan.m3u8"
   },
   {
     "item_id": "b096c55b-cf6e-4cd7-ae00-68b853f3b33b",
     "name": "O2TV",
     "description": "O2TV channel",
     "image_url": "/logos/b096c55b-cf6e-4cd7-ae00-68b853f3b33b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ5CICAde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/o2tv/KenhCoBan.m3u8"
   },
   {
     "item_id": "170fa474-c558-4732-b7fc-ef1c62f1d174",
     "name": "An Viên",
     "description": "An Viên channel",
     "image_url": "/logos/170fa474-c558-4732-b7fc-ef1c62f1d174.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQAeeSBbVVwbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/an-vien-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "5623965e-5f83-40fc-844f-b7b81d5999b4",
     "name": "Outdoor",
     "description": "Outdoor channel",
     "image_url": "/logos/5623965e-5f83-40fc-844f-b7b81d5999b4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ4FIDJdX0AbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/outdoor-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "449a950b-325a-478f-a511-aea93eed4d55",
     "name": "Channel News Asia",
     "description": "Channel News Asia channel",
     "image_url": "/logos/449a950b-325a-478f-a511-aea93eed4d55.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQIYNThcVV4bNAQHJ3tTQ1tXdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/channel-news-asia/KenhCoBan.m3u8"
   },
   {
     "item_id": "0710d8e4-6632-4662-81d0-0d4045be8e73",
     "name": "AFN",
     "description": "AFN channel",
     "image_url": "/logos/0710d8e4-6632-4662-81d0-0d4045be8e73.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQAWOntaVB19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/afn-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "d265c455-14eb-4838-88ea-340f5c8a334b",
     "name": "HGTV",
     "description": "HGTV channel",
     "image_url": "/logos/d265c455-14eb-4838-88ea-340f5c8a334b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkXICAde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hgtv/KenhCoBan.m3u8"
   },
   {
     "item_id": "f40b0af2-9824-49fa-8368-0f23d9860330",
     "name": "KBS World",
     "description": "KBS World channel",
     "image_url": "/logos/f40b0af2-9824-49fa-8368-0f23d9860330.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQoSJ3tFX0BaPk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/kbs-world/KenhCoBan.m3u8"
   },
   {
     "item_id": "81f299a0-f1ae-4824-9eda-9f73fccf6309",
     "name": "NHK",
     "description": "NHK channel",
     "image_url": "/logos/81f299a0-f1ae-4824-9eda-9f73fccf6309.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ8YP3l5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/nhk/KenhCoBan.m3u8"
   },
   {
     "item_id": "592bb094-2436-400d-b151-6d9fdebe8ff3",
     "name": "France 24",
     "description": "France 24 channel",
     "image_url": "/logos/592bb094-2436-400d-b151-6d9fdebe8ff3.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQcCNThRVR8Ebk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/france-24/KenhCoBan.m3u8"
   },
   {
     "item_id": "c95a8b93-288e-4e9e-b8e0-4a321f1778cd",
     "name": "CNBC",
     "description": "CNBC channel",
     "image_url": "/logos/c95a8b93-288e-4e9e-b8e0-4a321f1778cd.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQIeNjUfQ1YZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/cnbc-sd/KenhCoBan.m3u8"
   },
   {
     "item_id": "6766e0fc-60a7-46f4-a53d-e3813cd5fdb7",
     "name": "History",
     "description": "History channel",
     "image_url": "/logos/6766e0fc-60a7-46f4-a53d-e3813cd5fdb7.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkZJyJdQksbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/history-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "f84ef05b-edae-49f2-a57f-92885974b933",
     "name": "Kix",
     "description": "Kix channel",
     "image_url": "/logos/f84ef05b-edae-49f2-a57f-92885974b933.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQoZLHl5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/kix/KenhCoBan.m3u8"
   },
   {
     "item_id": "3caaf490-b47b-460b-bb35-973db9ff506c",
     "name": "Arirang",
     "description": "Arirang channel",
     "image_url": "/logos/3caaf490-b47b-460b-bb35-973db9ff506c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQACPSRTXlUZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/arirang/KenhCoBan.m3u8"
   },
   {
     "item_id": "b5775962-3516-441d-8395-1c98c49e328e",
     "name": "DaVinci",
     "description": "DaVinci channel",
     "image_url": "/logos/b5775962-3516-441d-8395-1c98c49e328e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQURIj9cU1sbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/davinci-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "20c904ab-b33f-4be9-8d0f-55dffaa55131",
     "name": "HTV1",
     "description": "HTV1 channel",
     "image_url": "/logos/20c904ab-b33f-4be9-8d0f-55dffaa55131.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEImcde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv1/KenhCoBan.m3u8"
   },
   {
     "item_id": "3e095f51-a7d6-47cf-acc7-e92b03ad439b",
     "name": "HTV2",
     "description": "HTV2 channel",
     "image_url": "/logos/3e095f51-a7d6-47cf-acc7-e92b03ad439b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEImQde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv2/KenhCoBan.m3u8"
   },
   {
     "item_id": "06aa63f5-9d22-4d02-9fef-62ed439b0ea1",
     "name": "HTV3",
     "description": "HTV3 channel",
     "image_url": "/logos/06aa63f5-9d22-4d02-9fef-62ed439b0ea1.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEImUde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv3/KenhCoBan.m3u8"
   },
   {
     "item_id": "0001cf0d-3981-4fbb-8378-08d0ece38ac2",
     "name": "HTV4",
     "description": "HTV4 channel",
     "image_url": "/logos/0001cf0d-3981-4fbb-8378-08d0ece38ac2.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEImIde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv4/KenhCoBan.m3u8"
   },
   {
     "item_id": "8e825cf1-86b8-4414-9763-c19c6be299be",
     "name": "HTV7",
     "description": "HTV7 channel",
     "image_url": "/logos/8e825cf1-86b8-4414-9763-c19c6be299be.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEImEfWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv7-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "af3305fa-9ef8-4f62-9317-8ac4d3504e4c",
     "name": "HTV9",
     "description": "HTV9 channel",
     "image_url": "/logos/af3305fa-9ef8-4f62-9317-8ac4d3504e4c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIm8fWFYZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv9-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "b7e9874a-10c6-43fc-adf3-39e0b5e7faf4",
     "name": "HTV Thể Thao",
     "description": "HTV Thể Thao channel",
     "image_url": "/logos/b7e9874a-10c6-43fc-adf3-39e0b5e7faf4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIntGWFcbLgkRO3l5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htv-the-thao/KenhCoBan.m3u8"
   },
   {
     "item_id": "d9299acf-78b7-481b-9a8b-532986f18839",
     "name": "HTVC gia đình",
     "description": "HTVC gia đình channel",
     "image_url": "/logos/d9299acf-78b7-481b-9a8b-532986f18839.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfV1tXdwUZOj4de1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-gia-dinh/KenhCoBan.m3u8"
   },
   {
     "item_id": "ffb924fb-ea5d-4b2b-b10e-87ab3d56ac62",
     "name": "HTVC phụ Nữ",
     "description": "HTVC phụ Nữ channel",
     "image_url": "/logos/ffb924fb-ea5d-4b2b-b10e-87ab3d56ac62.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfQFpDdw8Fex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-phu-nu/KenhCoBan.m3u8"
   },
   {
     "item_id": "822cff29-31bb-4712-b8b8-6d4aa4655c35",
     "name": "HTVC thuần việt",
     "description": "HTVC thuần việt channel",
     "image_url": "/logos/822cff29-31bb-4712-b8b8-6d4aa4655c35.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfRFpDOw9dIj9XRB19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-thuan-viet/KenhCoBan.m3u8"
   },
   {
     "item_id": "d72b5474-a449-4bbd-828f-a0ba76f51ee6",
     "name": "HTVC phim truyện",
     "description": "HTVC phim truyện channel",
     "image_url": "/logos/d72b5474-a449-4bbd-828f-a0ba76f51ee6.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfQFpfN0wEJiNLVVwbMgVfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-phim-truyen-hd/KenhCoBan.m3u8"
   },
   {
     "item_id": "aa4ced55-4496-4cfa-aea5-30def556ee61",
     "name": "HTVC ca nhạc",
     "description": "HTVC ca nhạc channel",
     "image_url": "/logos/aa4ced55-4496-4cfa-aea5-30def556ee61.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfU1MbNAkRN3l5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-ca-nhac/KenhCoBan.m3u8"
   },
   {
     "item_id": "9c5df005-2305-499b-a214-694a756451e9",
     "name": "HTVC+ Channel B",
     "description": "HTVC+ Channel B channel",
     "image_url": "/logos/9c5df005-2305-499b-a214-694a756451e9.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc/KenhCoBan.m3u8"
   },
   {
     "item_id": "e4abfa7b-1a99-4de5-9861-a2bfd87f5cfd",
     "name": "HTVC du lịch & cuộc sống",
     "description": "HTVC du lịch & cuộc sống channel",
     "image_url": "/logos/e4abfa7b-1a99-4de5-9861-a2bfd87f5cfd.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkEIjUfVEcbNggTPHtRRV1VdxIfOjEde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/htvc-du-lich-cuoc-song/KenhCoBan.m3u8"
   },
   {
     "item_id": "6a5c8fda-c4f6-493a-9a22-95a050a2568e",
     "name": "Vĩnh Long 1",
     "description": "Vĩnh Long 1 channel",
     "image_url": "/logos/6a5c8fda-c4f6-493a-9a22-95a050a2568e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcZOj4fXF1YPUxBex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vinh-long-1/KenhCoBan.m3u8"
   },
   {
     "item_id": "d31b11b2-2655-418d-80dd-2f56bee23aa0",
     "name": "Vĩnh Long 2",
     "description": "Vĩnh Long 2 channel",
     "image_url": "/logos/d31b11b2-2655-418d-80dd-2f56bee23aa0.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcZOj4fXF1YPUxCex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vinh-long-2/KenhCoBan.m3u8"
   },
   {
     "item_id": "95c37aed-88a9-4d2f-84e2-52e9ede8b6d4",
     "name": "Vĩnh Long 3",
     "description": "Vĩnh Long 3 channel",
     "image_url": "/logos/95c37aed-88a9-4d2f-84e2-52e9ede8b6d4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcZOj4fXF1YPUxDex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vinh-long-3/KenhCoBan.m3u8"
   },
   {
     "item_id": "dcb12b4f-2c77-4154-bfe1-698b7155b1c1",
     "name": "Vĩnh Long 4",
     "description": "Vĩnh Long 4 channel",
     "image_url": "/logos/dcb12b4f-2c77-4154-bfe1-698b7155b1c1.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcZOj4fXF1YPUxEex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vinh-long-4/KenhCoBan.m3u8"
   },
   {
     "item_id": "05d7ee0f-0324-4552-8642-86a5e7ebcee2",
     "name": "SCTV6",
     "description": "SCTV6 channel",
     "image_url": "/logos/05d7ee0f-0324-4552-8642-86a5e7ebcee2.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRITICAEH3lTNAkzOxRTXhxbaRRI",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/sctv6/KenhCoBan.m3u8"
   },
   {
     "item_id": "e3142cdc-4f06-4dd0-84a0-0364312358c0",
     "name": "SCTV2 - Today TV",
     "description": "SCTV2 - Today TV channel",
     "image_url": "/logos/e3142cdc-4f06-4dd0-84a0-0364312358c0.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRITICAAHUZZPgAJeSJEH3lTNAkzOxRTXhxbaRRI",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/sctv2-today-tv/KenhCoBan.m3u8"
   },
   {
     "item_id": "4d72b71b-de46-4b74-bdbb-0048d43d23cd",
     "name": "QTV 3",
     "description": "QTV 3 channel",
     "image_url": "/logos/4d72b71b-de46-4b74-bdbb-0048d43d23cd.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAEInsBH3lTNAkzOxRTXhxbaRRI",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/qtv-3/KenhCoBan.m3u8"
   },
   {
     "item_id": "58461008-d7b5-4060-9868-e4ce68ed4438",
     "name": "Hải Phòng 3",
     "description": "Hải Phòng 3 channel",
     "image_url": "/logos/58461008-d7b5-4060-9868-e4ce68ed4438.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkRPXtCWF1YPUxDex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hai-phong-3/KenhCoBan.m3u8"
   },
   {
     "item_id": "5aebe67c-5a02-4773-8f70-30e3ddca987e",
     "name": "Hà Nội 1",
     "description": "Hà Nội 1 channel",
     "image_url": "/logos/5aebe67c-5a02-4773-8f70-30e3ddca987e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkReThdWR8HdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ha-noi-1/KenhCoBan.m3u8"
   },
   {
     "item_id": "a658c59f-d8e9-4ce5-971b-3f2b60a3b85f",
     "name": "Hà Nội 2",
     "description": "Hà Nội 2 channel",
     "image_url": "/logos/a658c59f-d8e9-4ce5-971b-3f2b60a3b85f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkReThdWR8EdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ha-noi-2/KenhCoBan.m3u8"
   },
   {
     "item_id": "9614df93-2310-488e-a80d-22b6dfb5710d",
     "name": "An Giang",
     "description": "An Giang channel",
     "image_url": "/logos/9614df93-2310-488e-a80d-22b6dfb5710d.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQAeeTFbUVxRdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/an-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "b61c953e-8e05-48bd-a8f2-f06e91a33eea",
     "name": "Bắc Giang",
     "description": "Bắc Giang channel",
     "image_url": "/logos/b61c953e-8e05-48bd-a8f2-f06e91a33eea.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMRN3tVWVNYPU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/bac-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "b0f4e615-c7db-4d22-9fdb-8f69116a4b86",
     "name": "Bắc Kạn",
     "description": "Bắc Kạn channel",
     "image_url": "/logos/b0f4e615-c7db-4d22-9fdb-8f69116a4b86.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMRN3tZUVwZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/bac-kan/KenhCoBan.m3u8"
   },
   {
     "item_id": "8afdea82-7de3-46a2-8f86-a009878aa2a1",
     "name": "Bạc Liêu",
     "description": "Bạc Liêu channel",
     "image_url": "/logos/8afdea82-7de3-46a2-8f86-a009878aa2a1.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMRN3teWVdDdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/bac-lieu/KenhCoBan.m3u8"
   },
   {
     "item_id": "fcca785a-2a43-438c-bcf0-6fa5614533b0",
     "name": "Bắc Ninh",
     "description": "Bắc Ninh channel",
     "image_url": "/logos/fcca785a-2a43-438c-bcf0-6fa5614533b0.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMRN3tcWVxedSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/bac-ninh/KenhCoBan.m3u8"
   },
   {
     "item_id": "c63bf762-d6a8-4f57-965f-206fc0828733",
     "name": "Bến Tre",
     "description": "Bến Tre channel",
     "image_url": "/logos/c63bf762-d6a8-4f57-965f-206fc0828733.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMVOntGQlcZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ben-tre/KenhCoBan.m3u8"
   },
   {
     "item_id": "973c11a2-83f6-46c5-9d76-7b366fc3351f",
     "name": "Bình Định",
     "description": "Bình Định channel",
     "image_url": "/logos/973c11a2-83f6-46c5-9d76-7b366fc3351f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMZOj4fVFtYMk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/binh-dinh/KenhCoBan.m3u8"
   },
   {
     "item_id": "33ddb9b0-2722-460a-a930-1be712595ceb",
     "name": "BTV1",
     "description": "BTV1 channel",
     "image_url": "/logos/33ddb9b0-2722-460a-a930-1be712595ceb.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMEImcde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/btv1/KenhCoBan.m3u8"
   },
   {
     "item_id": "2b92c260-4683-486f-9494-b448fe30730a",
     "name": "BTV2",
     "description": "BTV2 channel",
     "image_url": "/logos/2b92c260-4683-486f-9494-b448fe30730a.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMEImQde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/btv2/KenhCoBan.m3u8"
   },
   {
     "item_id": "14db52d2-a189-4e90-ab90-9d2a1fa9f550",
     "name": "Bình Phước",
     "description": "Bình Phước channel",
     "image_url": "/logos/14db52d2-a189-4e90-ab90-9d2a1fa9f550.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMZOj4fQFpDNQJfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/binh-phuoc/KenhCoBan.m3u8"
   },
   {
     "item_id": "b2ab6666-a255-43db-8767-385be15ec32c",
     "name": "Bình Thuận",
     "description": "Bình Thuận channel",
     "image_url": "/logos/b2ab6666-a255-43db-8767-385be15ec32c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQMZOj4fRFpDOw9fHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/binh-thuan/KenhCoBan.m3u8"
   },
   {
     "item_id": "8f3070f2-63f1-46f0-b9b9-3eedfbbad0f4",
     "name": "Cà Mau",
     "description": "Cà Mau channel",
     "image_url": "/logos/8f3070f2-63f1-46f0-b9b9-3eedfbbad0f4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQIReTtTRR19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ca-mau/KenhCoBan.m3u8"
   },
   {
     "item_id": "fb014959-7479-4aca-9e38-2d0c2e727eb6",
     "name": "Cần Thơ 1",
     "description": "Cần Thơ 1 channel",
     "image_url": "/logos/fb014959-7479-4aca-9e38-2d0c2e727eb6.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQIROntGWF0ZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/can-tho/KenhCoBan.m3u8"
   },
   {
     "item_id": "edbe2c61-f8f1-4577-b2a5-487a6a5bf47f",
     "name": "Cần Thơ 2",
     "description": "Cần Thơ 2 channel",
     "image_url": "/logos/edbe2c61-f8f1-4577-b2a5-487a6a5bf47f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkRIXtVWVNYPU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hau-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "dacc32b7-1bd2-4b1e-be8a-50e1d022204f",
     "name": "Cần Thơ 3",
     "description": "Cần Thơ 3 channel",
     "image_url": "/logos/dacc32b7-1bd2-4b1e-be8a-50e1d022204f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRIfN3tGQlNYPU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/soc-trang/KenhCoBan.m3u8"
   },
   {
     "item_id": "73fc24a3-68f8-49b8-a0f2-8d2cb5fa56f2",
     "name": "Cao Bằng",
     "description": "Cao Bằng channel",
     "image_url": "/logos/73fc24a3-68f8-49b8-a0f2-8d2cb5fa56f2.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQIRO3tQUVxRdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/cao-bang/KenhCoBan.m3u8"
   },
   {
     "item_id": "1580d14e-a636-4fbb-b106-061c4b857b7b",
     "name": "Đà Nẵng",
     "description": "Đà Nẵng channel",
     "image_url": "/logos/1580d14e-a636-4fbb-b106-061c4b857b7b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQUReThTXlUZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/da-nang/KenhCoBan.m3u8"
   },
   {
     "item_id": "695de67a-3010-4df7-8ad4-7b621f715816",
     "name": "Đắc Nông",
     "description": "Đắc Nông channel",
     "image_url": "/logos/695de67a-3010-4df7-8ad4-7b621f715816.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQURN3tcX1xRdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dac-nong/KenhCoBan.m3u8"
   },
   {
     "item_id": "b1b639f4-7ad1-4ef9-9504-818001dba6ef",
     "name": "Đắk Lắk",
     "description": "Đắk Lắk channel",
     "image_url": "/logos/b1b639f4-7ad1-4ef9-9504-818001dba6ef.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQURP3teUVkZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dak-lak/KenhCoBan.m3u8"
   },
   {
     "item_id": "4bc2b02a-b691-4866-befd-170d4ce51a67",
     "name": "Điện Biên",
     "description": "Điện Biên channel",
     "image_url": "/logos/4bc2b02a-b691-4866-befd-170d4ce51a67.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQUZMTgfUltTNE47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dien-bien/KenhCoBan.m3u8"
   },
   {
     "item_id": "73140a1f-d308-429a-bd70-cb5c3455b21f",
     "name": "Nam Định",
     "description": "Nam Định channel",
     "image_url": "/logos/73140a1f-d308-429a-bd70-cb5c3455b21f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ8ROXtWWVxedSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/nam-dinh/KenhCoBan.m3u8"
   },
   {
     "item_id": "1eacbee4-6159-407a-9d56-a94c70c44c3e",
     "name": "Đồng Nai",
     "description": "Đồng Nai channel",
     "image_url": "/logos/1eacbee4-6159-407a-9d56-a94c70c44c3e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQUfOjEfXlNfdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dong-nai/KenhCoBan.m3u8"
   },
   {
     "item_id": "c00c8dde-f0bb-4b7b-9f3f-e80db062bf1e",
     "name": "Đồng Tháp",
     "description": "Đồng Tháp channel",
     "image_url": "/logos/c00c8dde-f0bb-4b7b-9f3f-e80db062bf1e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQUfOjEfRFpXKk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dong-thap/KenhCoBan.m3u8"
   },
   {
     "item_id": "59ab0011-e778-4435-960f-51b3ee003234",
     "name": "Gia Lai",
     "description": "Gia Lai channel",
     "image_url": "/logos/59ab0011-e778-4435-960f-51b3ee003234.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQYZNXteUVsZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/gia-lai/KenhCoBan.m3u8"
   },
   {
     "item_id": "dbdb9364-ab7b-4f70-8351-3308681cec26",
     "name": "Hà Giang",
     "description": "Hà Giang channel",
     "image_url": "/logos/dbdb9364-ab7b-4f70-8351-3308681cec26.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkReTFbUVxRdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ha-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "188825da-8316-4e7a-a9d2-427abb0cc40c",
     "name": "Hà Nam",
     "description": "Hà Nam channel",
     "image_url": "/logos/188825da-8316-4e7a-a9d2-427abb0cc40c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkReThTXR19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ha-nam/KenhCoBan.m3u8"
   },
   {
     "item_id": "b6035631-778e-47aa-803f-c8b41cf285ab",
     "name": "Hà Tĩnh",
     "description": "Hà Tĩnh channel",
     "image_url": "/logos/b6035631-778e-47aa-803f-c8b41cf285ab.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkReSJbXloZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ha-tinh/KenhCoBan.m3u8"
   },
   {
     "item_id": "cdd82ace-6532-442f-aad7-5af64bd8de83",
     "name": "Hải Dương",
     "description": "Hải Dương channel",
     "image_url": "/logos/cdd82ace-6532-442f-aad7-5af64bd8de83.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkRPXtWRV1YPU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hai-duong/KenhCoBan.m3u8"
   },
   {
     "item_id": "7525368e-55e3-4c2f-b2f9-7cb0f153e6ca",
     "name": "Hải Phòng",
     "description": "Hải Phòng channel",
     "image_url": "/logos/7525368e-55e3-4c2f-b2f9-7cb0f153e6ca.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkRPXtCWF1YPU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hai-phong/KenhCoBan.m3u8"
   },
   {
     "item_id": "fb81bf55-17e1-4a7b-b816-b5858cfa5067",
     "name": "Hòa Bình",
     "description": "Hòa Bình channel",
     "image_url": "/logos/fb81bf55-17e1-4a7b-b816-b5858cfa5067.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkfNXtQWVxedSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hoa-binh/KenhCoBan.m3u8"
   },
   {
     "item_id": "e0149f49-8afa-4abe-af37-6b0c7d218cf4",
     "name": "Huế",
     "description": "Huế channel",
     "image_url": "/logos/e0149f49-8afa-4abe-af37-6b0c7d218cf4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkFMXl5VVxeGQ4yNTgcXQFDYg==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hue/KenhCoBan.m3u8"
   },
   {
     "item_id": "fc9ac3fd-c468-4af1-838b-7521d361be2b",
     "name": "Hưng Yên",
     "description": "Hưng Yên channel",
     "image_url": "/logos/fc9ac3fd-c468-4af1-838b-7521d361be2b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkFOjEfSVdYdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hung-yen/KenhCoBan.m3u8"
   },
   {
     "item_id": "1e47b1b7-9756-4c5c-bde2-8cd705f35ee8",
     "name": "Khánh Hòa",
     "description": "Khánh Hòa channel",
     "image_url": "/logos/1e47b1b7-9756-4c5c-bde2-8cd705f35ee8.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQoYNThaHVpZO047MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/khanh-hoa/KenhCoBan.m3u8"
   },
   {
     "item_id": "c5876914-144a-4492-80c5-22ea30eee78a",
     "name": "Kiên Giang",
     "description": "Kiên Giang channel",
     "image_url": "/logos/c5876914-144a-4492-80c5-22ea30eee78a.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQoZMTgfV1tXNAZfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/kien-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "14775c1c-bb52-4536-8267-099ff555f312",
     "name": "Kon Tum",
     "description": "Kon Tum channel",
     "image_url": "/logos/14775c1c-bb52-4536-8267-099ff555f312.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQofOntGRV8ZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/kon-tum/KenhCoBan.m3u8"
   },
   {
     "item_id": "09a66f69-db9d-4316-a173-d807f2852cf8",
     "name": "Lai Châu",
     "description": "Lai Châu channel",
     "image_url": "/logos/09a66f69-db9d-4316-a173-d807f2852cf8.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ0RPXtRWFNDdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/lai-chau/KenhCoBan.m3u8"
   },
   {
     "item_id": "144ccb0c-5078-45ac-849c-13342634effc",
     "name": "Lâm Đồng",
     "description": "Lâm Đồng channel",
     "image_url": "/logos/144ccb0c-5078-45ac-849c-13342634effc.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ0ROXtWX1xRdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/lam-dong/KenhCoBan.m3u8"
   },
   {
     "item_id": "53ad5eef-e63f-44a5-ad10-cf95173a9a2c",
     "name": "Lạng Sơn",
     "description": "Lạng Sơn channel",
     "image_url": "/logos/53ad5eef-e63f-44a5-ad10-cf95173a9a2c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ0ROjEfQ11YdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/lang-son/KenhCoBan.m3u8"
   },
   {
     "item_id": "ba3c9790-9f42-4800-a113-66ed95fee9a1",
     "name": "Lào Cai",
     "description": "Lào Cai channel",
     "image_url": "/logos/ba3c9790-9f42-4800-a113-66ed95fee9a1.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ0RO3tRUVsZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/lao-cai/KenhCoBan.m3u8"
   },
   {
     "item_id": "7e7042c3-bd9e-4ca3-bcba-14c4a4f153cf",
     "name": "Long An",
     "description": "Long An channel",
     "image_url": "/logos/7e7042c3-bd9e-4ca3-bcba-14c4a4f153cf.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ0fOjEfUVwZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/long-an/KenhCoBan.m3u8"
   },
   {
     "item_id": "8ce372e4-7f23-4852-beb6-a076a966441d",
     "name": "Nghệ An",
     "description": "Nghệ An channel",
     "image_url": "/logos/8ce372e4-7f23-4852-beb6-a076a966441d.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ8XPDMfUVwZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/nghe-an/KenhCoBan.m3u8"
   },
   {
     "item_id": "f7025c59-f3c5-4237-a2b0-c40e23eb7c5a",
     "name": "Ninh Bình",
     "description": "Ninh Bình channel",
     "image_url": "/logos/f7025c59-f3c5-4237-a2b0-c40e23eb7c5a.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ8ZOj4fUltYMk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ninh-binh/KenhCoBan.m3u8"
   },
   {
     "item_id": "b2d1bc10-f709-4a40-bdac-af8c9ee74e3c",
     "name": "Ninh Thuận",
     "description": "Ninh Thuận channel",
     "image_url": "/logos/b2d1bc10-f709-4a40-bdac-af8c9ee74e3c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQ8ZOj4fRFpDOw9fHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/ninh-thuan/KenhCoBan.m3u8"
   },
   {
     "item_id": "c7d44621-2337-4ba2-9e87-c3395643051c",
     "name": "Phú Thọ",
     "description": "Phú Thọ channel",
     "image_url": "/logos/c7d44621-2337-4ba2-9e87-c3395643051c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedREYIXtGWF0ZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/phu-tho/KenhCoBan.m3u8"
   },
   {
     "item_id": "f37a5027-fc3d-4657-b0ba-0b44616fd8c3",
     "name": "Phú Yên",
     "description": "Phú Yên channel",
     "image_url": "/logos/f37a5027-fc3d-4657-b0ba-0b44616fd8c3.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedREYIXtLVVwZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/phu-yen/KenhCoBan.m3u8"
   },
   {
     "item_id": "36d5687f-3405-4f73-9735-5bc541062206",
     "name": "Quảng Bình",
     "description": "Quảng Bình channel",
     "image_url": "/logos/36d5687f-3405-4f73-9735-5bc541062206.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAFNThVHVBfNAlfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/quang-binh/KenhCoBan.m3u8"
   },
   {
     "item_id": "f8db8c43-cc45-48cf-9f48-b1819857a5e9",
     "name": "Quảng Nam",
     "description": "Quảng Nam channel",
     "image_url": "/logos/f8db8c43-cc45-48cf-9f48-b1819857a5e9.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAFNThVHVxXN047MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/quang-nam/KenhCoBan.m3u8"
   },
   {
     "item_id": "0eb1c7ea-ab50-4b03-bc96-0e51faffba9a",
     "name": "Quảng Ngãi",
     "description": "Quảng Ngãi channel",
     "image_url": "/logos/0eb1c7ea-ab50-4b03-bc96-0e51faffba9a.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAFNThVHVxROwhfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/quang-ngai/KenhCoBan.m3u8"
   },
   {
     "item_id": "aebb0a1d-4d61-46eb-b465-d93d18bdf8c6",
     "name": "QTV 1",
     "description": "QTV 1 channel",
     "image_url": "/logos/aebb0a1d-4d61-46eb-b465-d93d18bdf8c6.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAEInsDH3lTNAkzOxRTXhxbaRRI",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/qtv-1/KenhCoBan.m3u8"
   },
   {
     "item_id": "87747d65-97d2-4d61-9158-008d2ebe4ffb",
     "name": "Quảng Trị",
     "description": "Quảng Trị channel",
     "image_url": "/logos/87747d65-97d2-4d61-9158-008d2ebe4ffb.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRAFNThVHUZEM047MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/quang-tri/KenhCoBan.m3u8"
   },
   {
     "item_id": "1f4a5725-2fac-46de-93fb-1b63dc4675ce",
     "name": "Sơn La",
     "description": "Sơn La channel",
     "image_url": "/logos/1f4a5725-2fac-46de-93fb-1b63dc4675ce.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRIfOnteUR19Pw8YFzlwUVwYN1IFbA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/son-la/KenhCoBan.m3u8"
   },
   {
     "item_id": "1756c71a-37ad-4464-9245-5103397abcd4",
     "name": "Tây Ninh",
     "description": "Tây Ninh channel",
     "image_url": "/logos/1756c71a-37ad-4464-9245-5103397abcd4.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRURLXtcWVxedSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tay-ninh/KenhCoBan.m3u8"
   },
   {
     "item_id": "ee22ef5a-8b21-40c2-9770-6fa6e82eacca",
     "name": "Thái Bình",
     "description": "Thái Bình channel",
     "image_url": "/logos/ee22ef5a-8b21-40c2-9770-6fa6e82eacca.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUYNT8fUltYMk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/thai-binh/KenhCoBan.m3u8"
   },
   {
     "item_id": "9d595ca5-1e40-41e0-aa31-f0ba7fde5b14",
     "name": "Thái Nguyên",
     "description": "Thái Nguyên channel",
     "image_url": "/logos/9d595ca5-1e40-41e0-aa31-f0ba7fde5b14.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUYNT8fXlVDIwQeex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/thai-nguyen/KenhCoBan.m3u8"
   },
   {
     "item_id": "b687e46a-f908-4998-ac3b-020c2c9991f5",
     "name": "Thanh Hóa",
     "description": "Thanh Hóa channel",
     "image_url": "/logos/b687e46a-f908-4998-ac3b-020c2c9991f5.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUYNThaHVpZO047MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/thanh-hoa/KenhCoBan.m3u8"
   },
   {
     "item_id": "7fa5354f-1123-499a-a2c6-9803d6a85f4f",
     "name": "Tiền Giang",
     "description": "Tiền Giang channel",
     "image_url": "/logos/7fa5354f-1123-499a-a2c6-9803d6a85f4f.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUZMTgfV1tXNAZfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tien-giang/KenhCoBan.m3u8"
   },
   {
     "item_id": "6089ee93-c747-4129-96ae-43d47122aa86",
     "name": "Trà Vinh",
     "description": "Trà Vinh channel",
     "image_url": "/logos/6089ee93-c747-4129-96ae-43d47122aa86.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUCNXtEWVxedSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tra-vinh/KenhCoBan.m3u8"
   },
   {
     "item_id": "301f41cd-311e-4091-a885-4c5d4a11f6f2",
     "name": "Tuyên Quang",
     "description": "Tuyên Quang channel",
     "image_url": "/logos/301f41cd-311e-4091-a885-4c5d4a11f6f2.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUFLTNcHUNDOw8Xex1XXlp1NSMROnhfA0cO",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tuyen-quang/KenhCoBan.m3u8"
   },
   {
     "item_id": "69498305-f208-4f00-abb5-9f88002af26d",
     "name": "Vĩnh Phúc",
     "description": "Vĩnh Phúc channel",
     "image_url": "/logos/69498305-f208-4f00-abb5-9f88002af26d.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcZOj4fQFpDOU47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vinh-phuc/KenhCoBan.m3u8"
   },
   {
     "item_id": "77ce8a4d-9050-4c91-b7b5-f6ea39e99038",
     "name": "Vũng Tàu",
     "description": "Vũng Tàu channel",
     "image_url": "/logos/77ce8a4d-9050-4c91-b7b5-f6ea39e99038.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRcFOjEfRFNDdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vung-tau/KenhCoBan.m3u8"
   },
   {
     "item_id": "35dfb0a0-e344-40ea-a3e3-95bd1e5def16",
     "name": "Yên Bái",
     "description": "Yên Bái channel",
     "image_url": "/logos/35dfb0a0-e344-40ea-a3e3-95bd1e5def16.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRgVOntQUVsZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/yen-bai/KenhCoBan.m3u8"
   },
   {
     "item_id": "dca81ded-5a5e-4e34-a640-d975e79cb434",
     "name": "Đồng Nai 2",
     "description": "Đồng Nai 2 channel",
     "image_url": "/logos/dca81ded-5a5e-4e34-a640-d975e79cb434.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQUfOjEfXlNfd1NfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/dong-nai-2/KenhCoBan.m3u8"
   },
   {
     "item_id": "8013e27e-5df3-46d0-bbc6-f08ca29589c5",
     "name": "FM90(Kênh FM)",
     "description": "FM90(Kênh FM) channel",
     "image_url": "/logos/8013e27e-5df3-46d0-bbc6-f08ca29589c5.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQcdbWYde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/fm90/KenhCoBan.m3u8"
   },
   {
     "item_id": "c20488a3-aded-4357-9fbf-33504f0c21fe",
     "name": "FM96(Kênh FM)",
     "description": "FM96(Kênh FM) channel",
     "image_url": "/logos/c20488a3-aded-4357-9fbf-33504f0c21fe.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQcdbWAde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/fm96/KenhCoBan.m3u8"
   },
   {
     "item_id": "f8103552-7fd9-41ef-b8ff-a0164524fa6c",
     "name": "HITV",
     "description": "HITV channel",
     "image_url": "/logos/f8103552-7fd9-41ef-b8ff-a0164524fa6c.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkZICAde1dYMiIfFjdcHl8FL1k=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hitv/KenhCoBan.m3u8"
   },
   {
     "item_id": "4925d6d2-b005-4924-9717-968b2cdae80b",
     "name": "YouTV",
     "description": "YouTV channel",
     "image_url": "/logos/4925d6d2-b005-4924-9717-968b2cdae80b.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRgfISJEH3lTNAkzOxRTXhxbaRRI",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/youtv/KenhCoBan.m3u8"
   },
   {
     "item_id": "dfbd2866-7ae7-44a5-a237-552266f12a21",
     "name": "TV360 Live",
     "description": "TV360 Live channel",
     "image_url": "/logos/dfbd2866-7ae7-44a5-a237-552266f12a21.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUGZ2ACHl5fLARfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tv360.live/KenhCoBan.m3u8"
   },
   {
     "item_id": "b753b81b-95e1-48ee-8103-998208828e6a",
     "name": "TV360+ 9",
     "description": "TV360+ 9 channel",
     "image_url": "/logos/b753b81b-95e1-48ee-8103-998208828e6a.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUGZ2ACHQsZEQQePBVdclNYdAxDIW4=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tv360-9/KenhCoBan.m3u8"
   },
   {
     "item_id": "1698c400-12e6-4ffa-aa8b-a93cb6db6c02",
     "name": "TV360+ 10",
     "description": "TV360+ 10 channel",
     "image_url": "/logos/1698c400-12e6-4ffa-aa8b-a93cb6db6c02.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUGZ2ACHQMGdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tv360-10/KenhCoBan.m3u8"
   },
   {
     "item_id": "5b317ffc-c493-4c07-bf44-0790906f77bf",
     "name": "TV360+ 11",
     "description": "TV360+ 11 channel",
     "image_url": "/logos/5b317ffc-c493-4c07-bf44-0790906f77bf.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedRUGZ2ACHQMHdSoVOj5xX3BXNE8dZyMK",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/tv360-11/KenhCoBan.m3u8"
   },
   {
     "item_id": "53069504-3eb8-4cc6-961b-5853930a990e",
     "name": "Phim Việt",
     "description": "Phim Việt channel",
     "image_url": "/logos/53069504-3eb8-4cc6-961b-5853930a990e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedREYPTsfRltTLk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/phim-viet/KenhCoBan.m3u8"
   },
   {
     "item_id": "b8abea88-c576-402d-9ed2-bed0f0e54183",
     "name": "Phim Âu Mỹ",
     "description": "Phim Âu Mỹ channel",
     "image_url": "/logos/b8abea88-c576-402d-9ed2-bed0f0e54183.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedREYPTsfUUcbNxhfHzNcWHFZGAAeejsBRQo=",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/phim-au-my/KenhCoBan.m3u8"
   },
   {
     "item_id": "f3765057-630e-4ada-8222-1329ceb32b5e",
     "name": "Hoạt hình",
     "description": "Hoạt hình channel",
     "image_url": "/logos/f3765057-630e-4ada-8222-1329ceb32b5e.png",
-    "m3u8_url": "MhUEJCUIHx1CNQgJMSNEWVdCNAAdejJCVFxFdA4CM3lmRUtTLiUfPR1aX1xREQgePBJdUVxedQkfNSIfWFtYMk47MThac110Ow9eOWVHCA==",
-    "_encoded": true
+    "m3u8_url": "https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/hoat-hinh/KenhCoBan.m3u8"
   }
 ]
