@@ -1,4 +1,4 @@
-import { memo, useState, useCallback, useEffect } from 'react';
+import { memo, useState, useCallback } from 'react';
 import type { Channel } from '@dummyyy/channels';
 
 import './ChannelCard.css';
@@ -19,12 +19,6 @@ function LazyImage({ src, alt }: { src: string; alt: string }) {
 
   // Use the direct URL (now local)
   const activeSrc = src;
-
-  // Reset state when src changes
-  useEffect(() => {
-    setLoaded(false);
-    setError(false);
-  }, [src]);
 
   const handleLoad = useCallback(() => setLoaded(true), []);
   const handleError = useCallback(() => setError(true), []);
@@ -68,7 +62,8 @@ function ChannelCard({
       aria-label={`${channel.name}${isFavorite ? ' (favorite)' : ''}`}
     >
       <div className="channel-card__image">
-        <LazyImage src={channel.logo} alt={channel.name} />
+        {/* key resets load state; an effect would run after a cached image's load event and hide it */}
+        <LazyImage key={channel.logo} src={channel.logo} alt={channel.name} />
         {isFavorite && (
           <div className="channel-card__favorite" onClick={(e) => { e.stopPropagation(); onFavorite(); }}>
             ★

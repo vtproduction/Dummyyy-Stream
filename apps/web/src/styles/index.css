@@ -50,12 +50,12 @@ body {
 }
 
 /* Lazy loading images */
-img {
+.channel-card__image img {
   opacity: 0;
   transition: opacity 0.3s ease;
 }
 
-img.loaded {
+.channel-card__image img.loaded {
   opacity: 1;
 }
 
